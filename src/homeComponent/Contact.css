@@ -1,0 +1,247 @@
+/* ========================= */
+/* SECTION */
+/* ========================= */
+
+.contact-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    background-color: var(--color-primary);
+    margin-bottom: 0;
+}
+
+
+/* ========================= */
+/* CONTENT */
+/* ========================= */
+
+.contact-content {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+
+    margin: auto;
+    padding: var(--padding-hero);
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+
+/* ========================= */
+/* LEFT */
+/* ========================= */
+
+.contact-content .left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.contact-content .left h1,
+.contact-content .left p {
+    color: var(--color-bg);
+}
+
+.contact-content .left p {
+    font-size: var(--fs-sm);
+}
+
+/* IMAGE */
+.contact-content .left .img-wrap {
+    background-color: var(--color-bg);
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.contact-content .left .img-wrap img {
+    width: 120%;
+    height: auto;
+    transform: translate(-8%, -8%);
+}
+
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form-card {
+    width: 100%;
+    max-width: 360px;
+    /* 👈 instead of fixed width */
+
+    background: var(--color-bg);
+    border-radius: 14px;
+    padding: 20px 28px;
+
+    position: relative;
+    justify-self: center;
+}
+
+/* bottom accent */
+.form-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: var(--color-pop);
+
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+}
+
+/* title */
+.form-card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--color-pop);
+    font-weight: var(--fw-semibold);
+}
+
+/* form */
+.form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-card input,
+.form-card textarea {
+    border: none;
+    border-bottom: 1px solid var(--color-secondary-light);
+    padding: 10px 5px;
+    font-size: 14px;
+    outline: none;
+    background: transparent;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-bottom: 1px solid var(--color-pop-light);
+}
+
+.form-card textarea {
+    resize: none;
+    min-height: 80px;
+}
+
+/* button */
+.form-card button {
+    background-color: var(--color-pop);
+    color: var(--color-bg);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+    margin-top: 32px;
+
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-semibold);
+    padding: var(--padding-btn);
+}
+
+.form-card button:hover {
+    opacity: 0.85;
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.contact-section .footer {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14px;
+    color: #aaa;
+}
+
+
+/* ========================= */
+/* 📱 TABLET (≤ 1024px) */
+/* ========================= */
+
+@media (max-width: 1024px) {
+
+    .contact-content {
+        gap: 40px;
+        padding: var(--padding-1024);
+    }
+
+    .contact-content h1 {
+        font-size: var(--h1-700);
+    }
+
+    .contact-content .left .img-wrap {
+        width: 200px;
+        height: 200px;
+
+    }
+
+}
+
+
+/* ========================= */
+/* 📱 MOBILE (≤ 768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .contact-content h1 {
+        font-size: var(--h1-700);
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: var(--padding-700);
+        text-align: center;
+    }
+
+    .contact-content .left {
+        order: 1;
+    }
+
+    .form-card {
+        order: 2;
+    }
+}
+
+
+/* ========================= */
+/* 📱 SMALL PHONES (≤ 480px) */
+/* ========================= */
+
+@media (max-width: 480px) {
+    .contact-content {
+        padding: var(--padding-400);
+    }
+
+    .contact-content .left .img-wrap {
+        width: 220px;
+        height: 220px;
+
+    }
+
+    .contact-content .left h1 {
+        font-size: var(--h1-400);
+        margin-bottom: 0;
+    }
+
+    .contact-content .left p {
+        font-size: var(--h5-400);
+    }
+}

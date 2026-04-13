@@ -1,0 +1,214 @@
+/* ========================= */
+/* HERO LAYOUT */
+/* ========================= */
+
+.hero-shell {
+    margin-top: 50px;
+    max-width: 1200px;
+
+
+
+    padding: var(--padding-hero);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+
+    margin-inline: auto;
+    position: relative;
+
+}
+
+.hero-text h1 {
+    font-size: 48px;
+}
+
+.hero-text h4,
+.hero-text h1 {
+    margin-bottom: 10px;
+}
+
+.hero-text span {
+    font-weight: bold;
+}
+
+.hero-text .hashtags {
+    display: flex;
+    gap: 30px;
+    font-style: italic;
+}
+
+.hero-text a {
+    display: inline-block;
+    background-color: var(--color-pop);
+    color: var(--color-bg);
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.4);
+    border-radius: 999px;
+
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-semibold);
+    padding: var(--padding-btn-primary);
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+}
+
+.hero-text a:hover {
+    font-weight: var(--fw-bold);
+}
+
+
+/* ========================= */
+/* HERO IMAGE */
+/* ========================= */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+}
+
+.hero-image .img-wrap {
+    width: 320px;
+    height: 320px;
+
+    position: relative;
+    z-index: 0;
+
+}
+
+.hero-image .img-wrap .profile-wrap {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-image .img-wrap .profile-wrap img {
+    position: absolute;
+    width: 115%;
+
+    border-radius: 200px;
+
+    bottom: -20px;
+    left: -23px;
+    z-index: 1;
+}
+
+/* GAP */
+
+/* ICON */
+.hero-image .hero-icon {
+    position: absolute;
+    bottom: -5px;
+    right: 19px;
+    color: var(--color-primary);
+    font-size: 50px;
+    font-weight: bold;
+    z-index: 7;
+    border-radius: 50%;
+
+    background-color: var(--color-bg);
+}
+
+
+/* ========================= */
+/* 📱 TABLET (≤ 1024px) */
+/* ========================= */
+
+@media (max-width: 1024px) {
+    .hero-shell {
+        gap: 40px;
+        padding: var(--padding-1024);
+    }
+
+    .hero-text h1 {
+        font-size: var(--h1-1000);
+    }
+
+    .hero-text h4 {
+        font-size: var(--h4-1000);
+    }
+
+    .hero-image .img-wrap {
+        width: 260px;
+        height: 260px;
+    }
+
+    .hero-image .hero-icon {
+        font-size: 42px;
+        bottom: -15px;
+    }
+}
+
+
+/* ========================= */
+/* 📱 MOBILE (≤ 768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .hero-shell {
+        padding: var(--padding-700);
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-text {
+        order: 2;
+    }
+
+    .hero-image {
+        order: 1;
+    }
+
+    .hero-text h1 {
+        font-size: var(--h1-700);
+    }
+
+    .hero-text h4 {
+        font-size: var(--h4-700);
+    }
+
+    .hero-text h6 {
+        font-size: var(--h6-1000);
+    }
+
+    .hero-text .hashtags {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ========================= */
+/* 📱 SMALL PHONES (≤ 480px) */
+/* ========================= */
+
+@media (max-width: 480px) {
+    .hero-shell {
+        padding: var(--padding-400);
+    }
+
+    .hero-text h1 {
+        font-size: var(--h1-400);
+    }
+
+    .hero-text h4 {
+        font-size: var(--h4-400);
+    }
+
+    .hero-text h6 {
+        font-size: var(--h6-1000);
+    }
+
+    .hero-text a {
+        font-size: var(--h5-1000);
+        padding: 10px 18px;
+    }
+
+}

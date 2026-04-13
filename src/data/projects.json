@@ -1,0 +1,84 @@
+[
+    {
+        "id": 1,
+        "img": "/images/spa.webp",
+        "num": "01.",
+        "title": "GLOW Wellness Center",
+        "desc": "-- Booking experience",
+        "brief": "Booking system for service-based businesses with smotth scheduling and user-friendly flow.",
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/spa1.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/spa2.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/spa3.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/spa4.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/spa5.webp"
+            },
+            {
+                "type": "video",
+                "src": "/images/spa.mp4"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "img": "/images/oliva.webp",
+        "num": "02.",
+        "title": "Oliva Mare Restaurant",
+        "desc": "-- Ordering experience",
+        "brief": "Online ordering system with menu browsing, add-to-cart, and seemless checkout website flow.",
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/oliva1.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/oliva2.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/oliva3.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/oliva4.webp"
+            },
+            {
+                "type": "video",
+                "src": "/images/oliva.mp4"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "img": "/images/landing.webp",
+        "num": "03.",
+        "title": "FlowPilot Tasks App",
+        "desc": "-- Product-based experience",
+        "brief": "Conversion-focused landing pages designed to present any product clearly and drive action.",
+        "media": [
+            {
+                "type": "image",
+                "src": "/images/landing1.webp"
+            },
+            {
+                "type": "image",
+                "src": "/images/landing2.webp"
+            }
+        ]
+    }
+]

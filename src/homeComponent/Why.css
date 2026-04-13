@@ -1,0 +1,64 @@
+.why-shell {
+    padding: var(--padding-hero);
+    min-width: 1100px;
+
+    display: flex;
+    flex-direction: row;
+}
+
+.why-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 60%;
+}
+
+.why-shell .why {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 4px;
+    margin-left: 4px;
+}
+
+.why-shell h2 {
+    display: flex;
+    align-items: center;
+}
+
+.why-shell p {
+    min-width: 70%;
+    margin-bottom: 15px;
+}
+
+.why-shell li {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-semibold);
+    color: var(--color-primary);
+
+    display: flex;
+    gap: 12px;
+}
+
+.why-shell .img-wrap {
+    width: 40%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.why-shell .img-wrap img {
+
+    height: 120%;
+    width: auto;
+
+}

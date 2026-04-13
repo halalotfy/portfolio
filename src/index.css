@@ -1,0 +1,203 @@
+:root {
+  --font-heading: 'Lora', system-ui, -apple-system, sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  --color-primary: #1A1A1A;
+  --color-secondary: #6B6B6B;
+  --color-secondary-light: #9b9b9b;
+  --color-accent: #C58A5C;
+  --color-bg: #FAF8F6;
+
+  --color-pop: #C46A3C;
+  --color-pop-light: #E08A5B;
+  --color-pop-dark: #A6522E;
+
+
+  --fs-xxs: 10px;
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fs-3xl: 36px;
+  --fs-4xl: 48px;
+  --fs-5xl: 52px;
+  --fs-8xl: 64px;
+  --fs-10xl: 100px;
+
+  --h1-1000: 44px;
+  --h1-700: 42px;
+  --h1-400: 30px;
+
+  --h2-1000: 34px;
+  --h2-700: 32px;
+  --h2-400: 22px;
+
+  --h3-1000: 26px;
+  --h3-700: 24px;
+  --h3-400: 22px;
+
+  --h4-1000: 20px;
+  --h4-700: 16px;
+  --h4-400: 16px;
+
+  --h5-1000: 16px;
+  --h5-700: 14px;
+  --h5-400: 13px;
+
+  --h6-1000: 12px;
+  --h6-700: 12px;
+  --h6-400: 12px;
+
+  --fw-regular: 400;
+  --fw-medium: 550;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-bolder: 900;
+
+
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+
+  --padding-page: 44px 100px;
+  --padding-hero: 16px 100px;
+  --padding-navbar: 0px 16px;
+  --padding-card: 16px;
+  --padding-btn: 8px 18px;
+  --padding-btn-primary: 18px 18px;
+
+  --padding-1024: 12px 40px;
+  --padding-700: 8px 40px;
+  --padding-400: 4px 30px;
+
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 22px;
+
+  --margin-lg: 18px;
+  --margin-md: 14px;
+  --margin-sm: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-body);
+  color: var(--color-primary);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-primary);
+  margin-bottom: var(--space-sm);
+}
+
+h1 {
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+
+
+h2 {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-semibold);
+}
+
+h3 {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-meduim);
+}
+
+h4 {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-meduim);
+}
+
+h5 {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-meduim);
+}
+
+h6 {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-meduim);
+}
+
+
+p {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-regular);
+  color: var(--color-secondary);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+  font-size: var(--fs-xs);
+  margin-bottom: 5px;
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+button {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  padding: var(--padding-btn);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button:hover {
+  font-weight: var(--fw-bold);
+}
+
+
+.btn-primary {
+  background: var(--color-pop);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--color-pop-dark);
+
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+
+.section {
+  margin-bottom: 80px;
+}
